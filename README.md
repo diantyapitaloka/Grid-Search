@@ -47,7 +47,7 @@ data = pd.read_csv('Salary_Data.csv')
 ```
 
 ## 🍧🍨🍩 Separating Attributes and Labels 🍩🍨🍧
-Then separate the attributes and labels in the dataset. Do you still remember that if there is only 1 attribute in the dataset, we need to change its shape so that it can be used in model training.
+Then separate the attributes and labels in the dataset. Do you still remember that if there is only 1 attribute in the dataset, need to change its shape so that it can be used in model training.
 ```
 import numpy as np
 X = data['YearsExperience']
